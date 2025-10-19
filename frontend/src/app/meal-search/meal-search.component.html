@@ -1,0 +1,12 @@
+<div>
+  <input [(ngModel)]="query" placeholder="Search meals..." />
+  <button (click)="search()">Search</button>
+  <div *ngIf="meals.length">
+    <h3>Results</h3>
+    <ul>
+      <li *ngFor="let meal of meals">
+        {{ meal.strMeal }} <button (click)="addMeal(meal)">Add</button>
+      </li>
+    </ul>
+  </div>
+</div>
